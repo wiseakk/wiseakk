@@ -18,10 +18,10 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-
 main{width:min(1060px,calc(100% - 48px));max-width:1060px;margin:0 auto;padding:22px 0 60px}
 h1,h2{text-align:left}h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.04em;margin:0 0 16px}h3{margin:8px 0 12px;color:#e5f7e9}
 .spotlight{padding:65px 0 48px}.spotlight .intro{color:var(--muted);max-width:660px;margin:0 0 24px}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{background:linear-gradient(150deg,#1b2b30,#101a1f);border:1px solid var(--line);border-radius:20px;overflow:hidden}.project img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.project-copy{padding:22px}.project-copy h3{font-size:22px;margin:0 0 9px}.project-copy p{color:var(--muted);margin:0 0 18px;font-size:15px}.project-copy a{color:var(--accent);font-weight:700}
-.subhead{padding:36px 0 7px;border-top:1px solid var(--line);margin-top:24px}.subhead p{color:var(--muted);margin-top:0}
-.card{background:#121c22;border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}.card ul{padding-left:22px}.card li{margin:8px 0}.grid{display:grid;gap:16px}.grid-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.muted{color:var(--muted)}code{background:#20313a;color:var(--accent);padding:3px 6px;border-radius:5px}.badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}.badge img{height:27px}
-footer{padding:30px 24px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:14px}
+
+
+
+footer{padding:30px 24px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:14px}.connect{padding:40px 0 60px;border-top:1px solid var(--line)}.connect p{color:var(--muted);margin:0 0 24px;max-width:640px}
 @media(max-width:780px){header.hero{padding:22px 23px 42px}.hero-grid,.project-grid{grid-template-columns:1fr}.hero-grid{margin-top:44px;gap:25px}main{width:calc(100% - 32px)}.spotlight{padding-top:44px}.card{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -31,7 +31,7 @@ footer{padding:30px 24px;border-top:1px solid var(--line);color:var(--muted);tex
 <header class="hero">
 <nav aria-label="Главная навигация">
   <strong>wise / akk</strong>
-  <div class="navlinks"><a href="#projects">Projects</a><a href="#requisites">Services &amp; legal</a><a href="#contacts">Contact</a><a href="https://github.com/wiseakk">GitHub ↗</a></div>
+  <div class="navlinks"><a href="#projects">Projects</a><a href="https://github.com/wiseakk">GitHub ↗</a></div>
 </nav>
 <div class="hero-grid">
   <div>
@@ -60,95 +60,16 @@ footer{padding:30px 24px;border-top:1px solid var(--line);color:var(--muted);tex
     </article>
   </div>
 </section>
-<div class="subhead"><span class="eyebrow">Information</span><h2>Services &amp; legal</h2><p>Existing public business information, terms and contacts are preserved below.</p></div>
 
-
-  <!-- Реквизиты: то, что просит ЮKassa -->
-  <section class="card" id="requisites">
-    <h2>🧾 Реквизиты продавца</h2>
-    <ul>
-      <li><strong>Самозанятый:</strong> Артём Чириков</li>
-      <li><strong>ИНН:</strong> 246112827369</li>
-      <li><strong>Регион регистрации:</strong> г. Москва</li>
-      <li><strong>Email:</strong> <a href="mailto:artemchirikov8@gmail.com">artemchirikov8@gmail.com</a></li>
-      <li><strong>Telegram:</strong> <a href="https://t.me/wiseakk">@wiseakk</a></li>
-      <li><strong>Деятельность:</strong> разработка и продажа программных продуктов (ботов, VPN-доступа и прочего ПО)</li>
-      <li><strong>Оплата и выдача услуг:</strong> через Telegram-бот (проект в разработке, ссылка будет после запуска)</li>
-    </ul>
-  </section>
-
-  <!-- Услуги и цены: фиксированные прайсы и примеры -->
-  <section class="card" id="services">
-    <h2>💼 Услуги и цены</h2>
-    <div class="grid grid-2">
-      <div>
-        <h3>Разработка и интеграции</h3>
-        <ul>
-          <li>Разработка Telegram-бота под ключ — <strong>от 3000 ₽</strong></li>
-          <li>Интеграция API/вебхуков — <strong>от 1500 ₽</strong></li>
-          <li>Поддержка и доработки — <strong>по договоренности</strong></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Цифровые продукты</h3>
-        <ul>
-          <li>Подписка на VPN-доступ 30 дней — <strong>100 ₽</strong></li>
-          <li>Подписка на VPN-доступ 90 дней — <strong>290 ₽</strong></li>
-          <li>Подписка на VPN-доступ 120 дней — <strong>385 ₽</strong></li>
-          <li>Подписка на VPN-доступ 365 дней — <strong>1200 ₽</strong></li>
-        </ul>
-      </div>
-    </div>
-    <p class="muted">Цены ориентировочные. Итоговая стоимость может зависеть от объема работ и технического задания.</p>
-  </section>
-
-  <!-- Как клиент получает заказ: для цифровых товаров -->
-  <section class="card" id="delivery">
-    <h2>📦 Получение заказа</h2>
-    <p>Цифровые товары и услуги (доступ к VPN, программные компоненты, конфигурации) предоставляются после оплаты автоматически через Telegram-бот или направляются на указанный при заказе контакт (например, email). Срок предоставления — в день оплаты.</p>
-    <p class="muted">Физические товары не продаются.</p>
-  </section>
-
-  <!-- Правовая информация / оферта -->
-  <section class="card" id="legal">
-    <h2>⚖️ Правовая информация</h2>
-    <ul>
-      <li><a href="terms.html">Публичная оферта (условия использования и оказания услуг)</a></li>
-      <li>По вопросам возврата и качества услуг пишите на <a href="mailto:artemchirikov8@gmail.com">artemchirikov8@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <!-- Контакты и соцсети -->
-  <section class="card" id="contacts">
-    <h2>📬 Связь со мной</h2>
-    <ul>
-      <li>Telegram: <a href="https://t.me/wiseakk">@wiseakk</a></li>
-      <li>Discord: <code>wiseakk</code></li>
-      <li>VK: <a href="https://vk.com/go_outme">@go_outme</a></li>
-      <li>Kwork: <a href="https://kwork.ru/user/wiseakk">wiseakk</a></li>
-      <li>Gmail: <a href="mailto:artemchirikov8@gmail.com">artemchirikov8@gmail.com</a></li>
-      <li>GitHub: <a href="https://github.com/wiseakk">github.com/wiseakk</a></li>
-    </ul>
-    <div class="badges">
-      <a class="badge" href="https://t.me/wiseakk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/My-telegram-blue?style=for-the-badge&colorA=white&colorB=blue&logo=Telegram" alt="Telegram"></a>
-      <a class="badge" href="https://vk.com/go_outme" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/My-VK-blue?style=for-the-badge&colorA=white&colorB=blue&logo=VK&logoColor=blue" alt="VK"></a>
-      <a class="badge" href="https://kwork.ru/user/wiseakk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/My-Kwork-blue?style=for-the-badge&&colorA=white&colorB=blue&logo=Devbox&logoColor=black" alt="Kwork"></a>
-      <a class="badge" href="https://about.me/wiseakk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/about.me-white?style=for-the-badge&logo=accenture&logoColor=black" alt="about.me"></a>
-      <a class="badge" href="https://www.donationalerts.com/r/wiseakk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/donation-alerts-white?style=for-the-badge&colorA=white&colorB=orange&logo=frontendmentor&logoColor=black" alt="Donation Alerts"></a>
-      <a class="badge" href="mailto:artemchirikov8@gmail.com"><img src="https://img.shields.io/badge/Gmail-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-      <a class="badge" href="https://github.com/wiseakk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/my-github-black?style=for-the-badge&colorA=white&colorB=black&logo=github&logoColor=black" alt="GitHub"></a>
-    </div>
-  </section>
-
-  <section class="card">
-    <p class="muted" style="text-align:center">THIS PAGE IS STILL IN BETA. like iOS 26)</p>
-  </section>
-
+<section class="connect" aria-labelledby="connect-title">
+  <span class="eyebrow">Find the code</span>
+  <h2 id="connect-title">Let's build something useful.</h2>
+  <p>Explore my repositories, projects and updates on GitHub.</p>
+  <a class="btn" href="https://github.com/wiseakk">View GitHub ↗</a>
+</section>
 </main>
 
-<footer>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="">
-</footer>
+<footer>wise / akk · <a href="https://github.com/wiseakk">GitHub</a></footer>
 
 </body>
 </html>
