@@ -35,3 +35,16 @@ An affordable VPN service built for a small community. Simple, reliable, and foc
 </picture>
 
 [Visit WiseaVPN ↗](https://www.wiseavpn.fun/)
+---
+
+### MESh-widget
+
+*Your school day at a glance.*
+
+A native-looking iOS Scriptable widget for Moscow Electronic School — lessons, grades, and a customizable countdown to up to four EGE exams, right on your Home Screen.
+
+<a href="https://github.com/wiseakk/MESh-widget">
+  <img width="455" src="https://raw.githubusercontent.com/wiseakk/MESh-widget/main/docs/widget-preview.webp" alt="MESh-widget for iPhone: class schedule, grades and EGE countdowns">
+</a>
+
+[Explore MESh-widget ↗](https://github.com/wiseakk/MESh-widget) · [Installation guide ↗](https://github.com/wiseakk/MESh-widget#установка)
